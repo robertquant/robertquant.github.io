@@ -61,6 +61,7 @@
 <tr><td>W004</td><td>11/2 – 11/6</td><td class="pos">+1.72%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+1.72pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 <tr><td>W005</td><td>11/9 – 11/13</td><td class="neg">-0.94%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+0.94pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 <tr><td>W006</td><td>11/16 – 11/20</td><td class="neg">-1.54%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+1.54pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
+<tr><td>W007</td><td>11/23 – 11/27</td><td class="pos">+2.74%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+2.74pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 </table>
 <div class="highlight" style="margin-bottom:4px"><b>归档说明：</b>每周六 10:15（北京时间）随飞书周报同步入库。每期的完整版含动量排名、过滤线状态、入场检查清单三条件与净值账本。策略规则与回测依据见 <a href="etf-rotation-backtest-report.html">《ETF动量轮动策略完整回测报告》</a>。</div>
 </div>
@@ -433,6 +434,68 @@
 ③ 量能修复验证：1.31 万亿地量后能否持续回升至 1.5 万亿上方；<br>
 ④ 国产替代主线（代工双雄）的持续性 vs A/H 溢价收敛（华虹 A/H 溢价一度达 50%）；<br>
 ⑤ 沪深300 距 50 日线 -6.64%，收敛斜率放缓——三重门全过且过滤器关闭则系统入场，需写决策帖。
+</div>
+
+</div>
+</div>
+
+<div class="issue" id="w007">
+<div class="issue-h">W007 · 2026-11-28（交易周 11/23 – 11/27）</div>
+<div class="issue-b">
+
+<h3 style="margin-top:10px">一、市场全景</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>本周</th><th>备注</th></tr>
+<tr><td>上证指数</td><td>3606.49</td><td class="pos">+2.06%</td><td class="l">先抑后扬：周一+0.15%低开翻红（3538.95）→ 周二+0.27%高开低走（3548.37）→ 周三-2.03%失守3500（3476.47）→ 周四+0.01%缩量企稳（3476.88）→ 周五+3.73%放量长阳（3606.49）</td></tr>
+<tr><td>沪深300</td><td>—</td><td class="pos">+2.74%</td><td class="l">策略基准口径（11/20→11/27，引擎 ledger 实算 0.916→0.9411）</td></tr>
+<tr><td>创业板指</td><td>2443.96</td><td class="pos">+10.49%</td><td class="l">周三-4.19%一度跌至2183.58（约103个交易日腰斩位），周五+11.61%史诗级反弹</td></tr>
+<tr><td>两市成交额</td><td colspan="3" class="l">周二1.67→周三1.38→周四1.32万亿（缩量657亿，阶段地量）→周五2.02万亿（Q4首次单日破1.8万亿门槛），日均约1.6万亿</td></tr>
+</table>
+
+<h3>二、本周驱动</h3>
+<div class="warning">
+① <b>周末稳市组合拳（11/22–23）</b>：融资保证金100%→80%（11/30实施，理论增量资金近4000亿）、创业板做市商制度征求意见、交易所降费让利40亿+ → 周一低开翻红；<br>
+② <b>周三外围冲击（11/25）</b>：美联储鹰派（威廉姆斯）+AI泡沫担忧+关税威胁，韩KOSPI盘中熔断；沪指-2.03%失守3500、创指-4.19%、科创50-5.93%，超5200只下跌背景延续，成交1.38万亿；<br>
+③ <b>周四缩量磨底（11/26）</b>：成交1.32万亿地量，红利股护盘、南京银行等多只银行股新高，沪指+0.01%收3476.88；<br>
+④ <b>周五政策长阳（11/27）</b>：国常会稳市部署+中长期资金入市+四大行回购增持贷款超6000亿 → 沪指+3.73%、深成指+7.24%、创指+11.61%、科创50盘中+15%；半导体/电子170+股涨停或涨超10%，成交2.02万亿；<br>
+⑤ <b>产业催化</b>：英伟达停止向东南亚四国（新马泰印尼）发货（FT）+沙特炼油厂遇袭/霍尔木兹油轮触雷 → 国产算力替代（广东算力十五五规划：2028年1000EFlops优先国产芯片）与贵金属避险共振；统计局：电子行业1-10月利润同比+1倍。
+</div>
+
+<h3>三、策略运行状态</h3>
+<div class="cmp">
+  <div class="item"><b>大盘过滤（50日线）</b><br><span class="tag on">全周触发</span><br>沪深300 距 50 日线 -2.69%（前周 -6.64%），单周修复 3.95pct，收敛斜率显著加快，为 Q4 以来距线最近</div>
+  <div class="item"><b>仓位</b><br><span style="font-size:1.25em;font-weight:700;color:#cc0000">空仓</span><br>Q4 以来第 8 周未进场</div>
+  <div class="item"><b>本周超额</b><br><span style="font-size:1.25em;font-weight:700;color:#1a9c4b">+2.74pct</span><br>策略 0.00% vs 沪深300 +2.74%</div>
+  <div class="item"><b>Q4 累计超额</b><br><span style="font-size:1.25em;font-weight:700;color:#1a9c4b">+5.89pct</span><br>截至 11/27，ledger 实算（净值 1.000 vs 基准 0.9411）</div>
+</div>
+
+<h3>四、动量排名快照（11/27 收盘 · 54日动量）</h3>
+<table>
+<tr><th>#</th><th>ETF</th><th>代码</th><th>动量</th><th>vs 前周</th></tr>
+<tr><td>1</td><td class="l">银行ETF</td><td>512800</td><td class="pos">+7.7%</td><td class="neg">-5.6pct</td></tr>
+<tr><td>2</td><td class="l">医药ETF</td><td>512010</td><td class="pos">+2.1%</td><td class="pos">+4.4pct</td></tr>
+<tr><td>3</td><td class="l">消费ETF</td><td>159928</td><td class="pos">+1.2%</td><td class="neg">-3.7pct</td></tr>
+<tr><td>4</td><td class="l">沪深300ETF</td><td>510300</td><td class="neg">-9.8%</td><td class="pos">+4.3pct</td></tr>
+<tr><td>5</td><td class="l">地产ETF</td><td>512200</td><td class="neg">-16.5%</td><td class="pos">+2.0pct</td></tr>
+<tr><td>6</td><td class="l">中证500ETF</td><td>510500</td><td class="neg">-16.5%</td><td class="l">新入榜（前周第6黄金ETF退出）</td></tr>
+</table>
+<div class="highlight"><b>解读：</b>银行连续第 8 周榜首但动量自 +13.3% 回落至 +7.7%，防御抱团首次明显松动；医药（-2.3%→+2.1%）转正接力，与周五创新药/医药反弹共振；沪深300ETF 修复 4.3pct。黄金ETF 因周内贵金属反弹退出前六，中证500ETF 替补入榜。池内动量极差收窄至 24.2pct（前周 36.4pct），前六无一只动量恶化超-0.5pct——市场广度修复信号。<b>环境优先级高于标的质量</b>：距线仅 -2.69%，过滤器关闭在即，提前准备入场预案。</div>
+
+<h3>五、入场检查清单（三条件同时满足才解除空仓）</h3>
+<table>
+<tr><th>条件</th><th>判定标准</th><th>11/27 状态</th></tr>
+<tr><td class="l">① 收复 50 日线</td><td class="l">沪深300 收盘有效站上 50 日均线</td><td><span class="tag on">未满足（距线 -2.69%，较前周 -6.64% 修复 3.95pct，斜率显著加快，Q4 以来最接近）</span></td></tr>
+<tr><td class="l">② 量能回补</td><td class="l">两市成交额回到 1.8 万亿上方</td><td><span class="tag on">未满足（周五 2.02 万亿 Q4 首次单日达标，但周二至周四 1.32–1.67 万亿，日均约 1.6 万亿，单日脉冲待验证持续性）</span></td></tr>
+<tr><td class="l">③ 情绪温度回升</td><td class="l">涨跌家数/涨停家数/恐慌指标回暖</td><td><span class="tag on">回暖中（周五创指 +11.61%、科创50盘中 +15%、半导体170+股涨停，情绪单日爆发；但周一至周四恐慌延续——周三沪指 -2.03%、KOSPI 熔断，全周维度修复未确认）</span></td></tr>
+</table>
+
+<h3>六、下周关注</h3>
+<div class="box" style="margin:0">
+① <b>反弹持续性验证（最高优先）</b>：周五 2.02 万亿长阳后，量能能否站稳 1.8 万亿上方而非单日脉冲——政策长阳的 48h/5日检验；<br>
+② <b>过滤器关闭倒计时</b>：沪深300 距 50 日线仅 -2.69%，若①收复且②③确认，Q4 首次入场窗口临近——提前准备决策帖与标的顺位（银行/医药/消费的动量接力）；<br>
+③ <b>两融保证金 80% 新政 11/30 实施</b>：理论增量近 4000 亿的实际到位节奏；<br>
+④ <b>12 月美联储加息预期（CME 高位）</b>与美债收益率对风险偏好的压制是否缓解；<br>
+⑤ 国产算力替代主线（英伟达东南亚断供+BIS 新规）的持续性，及外围 AI 链感恩节空头回补（SOXL +17%、美光 +7%）后的走向。
 </div>
 
 </div>
