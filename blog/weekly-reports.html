@@ -65,6 +65,7 @@
 <tr><td>W008</td><td>11/30 – 12/4</td><td class="neg">-1.40%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+1.40pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 <tr><td>W009</td><td>12/7 – 12/11</td><td class="neg">-0.41%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+0.41pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 <tr><td>W010</td><td>12/14 – 12/18</td><td class="pos">+0.03%<sup>沪深300</sup></td><td>0.00%</td><td class="neg">-0.03pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
+<tr><td>W011</td><td>12/21 – 12/25</td><td class="neg">-2.21%<sup>沪深300</sup></td><td>0.00%</td><td class="pos">+2.21pct</td><td><span class="tag on">过滤触发·空仓</span></td><td><span class="tag on">未通过</span></td></tr>
 </table>
 <div class="highlight" style="margin-bottom:4px"><b>归档说明：</b>每周六 10:15（北京时间）随飞书周报同步入库。每期的完整版含动量排名、过滤线状态、入场检查清单三条件与净值账本。策略规则与回测依据见 <a href="etf-rotation-backtest-report.html">《ETF动量轮动策略完整回测报告》</a>。</div>
 </div>
@@ -679,6 +680,63 @@
 ③ <b>外围流动性压制</b>：1 月 FOMC 加息概率约 80% 的定价变化，费半 +8.65% 反弹后外围 AI 链的持续性；<br>
 ④ 中央经济工作会议"扩内需"细则落地节奏 vs 消费动量高位回落——动量榜首易主时的结构切换风险；<br>
 ⑤ 下周为 2026 年最后一个完整交易周，年末资金面与机构调仓对缩量格局的影响。
+<div class="issue" id="w011">
+<div class="issue-h">W011 · 2026-12-26（交易周 12/21 – 12/25）</div>
+<div class="issue-b">
+
+<h3 style="margin-top:10px">一、市场全景</h3>
+<table>
+<tr><th>指数</th><th>收盘</th><th>本周</th><th>备注</th></tr>
+<tr><td>上证指数</td><td>约3558</td><td class="neg">约-1.7%</td><td class="l">周一普涨（超4700股上涨）→ 周二3603.06(-0.59%) → 周三3578.63(-0.68%) → 周四3583.72(+0.14%) → 周五-0.72%（年末独立定价窗首日）</td></tr>
+<tr><td>沪深300</td><td>3902.84</td><td class="neg">-2.21%</td><td class="l">策略基准口径（12/18→12/25，引擎 ledger 实算 0.9244→0.904）；50日线约4021.8，距线-2.95%（约119点），较前周-1.46%走扩1.49pct</td></tr>
+<tr><td>创业板指</td><td>2189.33</td><td class="neg">周内重挫</td><td class="l">周二-3.40%（2284.84）→ 周三-2.52% → 周五2189.33三触-50%极值，AI/算力权重领跌</td></tr>
+<tr><td>两市成交额</td><td colspan="3" class="l">1.36→1.43→1.319→约1.2→1.23万亿，日均约1.31万亿，较上周（约1.4万亿）继续缩量，连续七周低于1.8万亿门槛，年末地量区运行</td></tr>
+</table>
+
+<h3>二、本周驱动</h3>
+<div class="warning">
+① <b>周一反弹开局（12/21）</b>：超4700股普涨、成交1.36万亿，AI应用/信创安全爆发（科大讯飞+7.31%），但半导体主力净流出30亿、中芯-2.41%、华虹-4.93%——指数收涨结构分化；<br>
+② <b>周二AI硬件重挫（12/22）</b>：新易盛-11.06%、中际旭创-9.91%（隔夜英伟达-4.6%拖累），创业板-3.40%、科创50-3.73%，超4400股下跌；美参议院通过《2026年出口管制现代化法案》送交特朗普；<br>
+③ <b>周三至周五缩量阴跌（12/23–12/25）</b>：12/23成交1.319万亿缩量1230亿、4815股下跌；12/24港股休市（圣诞）、陆股通关闭，沪指+0.14%但成交约1.2万亿；12/25年末独立定价窗首日，沪指-0.72%、成交1.23万亿，弱平衡无修复；<br>
+④ <b>外围流动性压制加重</b>：美11月核心PCE 3.4%（三年新高），市场定价1月FOMC再加息，10Y美债收益率&gt;5%；美股12/24圣诞前夕提前收盘（道指+0.9%、标普+0.7%），标普9月初以来首次周线两连涨，外围情绪略稳但未传导至A股量能；<br>
+⑤ <b>年末资金面</b>：年内最后一个完整交易周，机构调仓与年末效应叠加，量能持续萎缩至1.2万亿地量区；机器人概念周二主力净流入113.6亿居首（33股涨停）成为周内唯一持续性题材。
+</div>
+
+<h3>三、策略运行状态</h3>
+<div class="cmp">
+  <div class="item"><b>大盘过滤（50日线）</b><br><span class="tag on">全周触发</span><br>沪深300 距 50 日线 -2.95%（前周 -1.46%），走扩 1.49pct，Q4 首次走扩</div>
+  <div class="item"><b>仓位</b><br><span style="font-size:1.25em;font-weight:700;color:#cc0000">空仓</span><br>Q4 以来第 12 周未进场</div>
+  <div class="item"><b>本周超额</b><br><span style="font-size:1.25em;font-weight:700;color:#1a9c4b">+2.21pct</span><br>策略 0.00% vs 沪深300 -2.21%</div>
+  <div class="item"><b>Q4 累计超额</b><br><span style="font-size:1.25em;font-weight:700;color:#1a9c4b">+9.60pct</span><br>截至 12/25，ledger 实算（净值 1.000 vs 基准 0.904）</div>
+</div>
+
+<h3>四、动量排名快照（12/25 收盘 · 54日动量）</h3>
+<table>
+<tr><th>#</th><th>ETF</th><th>代码</th><th>动量</th><th>vs 前周</th></tr>
+<tr><td>1</td><td class="l">消费ETF</td><td>159928</td><td class="pos">+9.3%</td><td class="neg">-3.7pct</td></tr>
+<tr><td>2</td><td class="l">银行ETF</td><td>512800</td><td class="pos">+5.4%</td><td class="neg">-1.7pct</td></tr>
+<tr><td>3</td><td class="l">医药ETF</td><td>512010</td><td class="pos">+0.5%</td><td class="neg">-1.4pct</td></tr>
+<tr><td>4</td><td class="l">沪深300ETF</td><td>510300</td><td class="neg">-8.8%</td><td class="neg">-1.1pct</td></tr>
+<tr><td>5</td><td class="l">中证500ETF</td><td>510500</td><td class="neg">-10.7%</td><td class="pos">+1.7pct</td></tr>
+<tr><td>6</td><td class="l">黄金ETF</td><td>518880</td><td class="neg">-13.7%</td><td class="neg">-1.5pct</td></tr>
+</table>
+<div class="highlight"><b>解读：</b>消费连续第四周居首但动量自 +13.0% 续降至 +9.3%（-3.7pct），银行/医药同步衰减——防御三强动量连续第二周集体走弱，拥挤交易持续松动；中证500ETF 修复 1.7pct 升至第 5，与黄金ETF 位置对调（前六名单与上周完全一致）。前六极差 23.0pct，较前周（25.4pct）小幅收窄。<b>环境优先级高于标的质量</b>：距线走扩 1.49pct 打断收敛斜率，过滤器继续关闭。</div>
+
+<h3>五、入场检查清单（三条件同时满足才解除空仓）</h3>
+<table>
+<tr><th>条件</th><th>判定标准</th><th>12/25 状态</th></tr>
+<tr><td class="l">① 收复 50 日线</td><td class="l">沪深300 收盘有效站上 50 日均线</td><td><span class="tag on">未满足（收盘3902.84，MA50≈4021.8，距线-2.95%，较前周-1.46%走扩1.49pct，缺口约119点）</span></td></tr>
+<tr><td class="l">② 量能回补</td><td class="l">两市成交额回到 1.8 万亿上方</td><td><span class="tag on">未满足（日均约1.31万亿：1.36/1.43/1.319/约1.2/1.23，较上周约1.4万亿继续缩量，连续七周低于门槛）</span></td></tr>
+<tr><td class="l">③ 情绪温度回升</td><td class="l">涨跌家数/涨停家数/恐慌指标回暖</td><td><span class="tag on">未满足（周二4402股下跌、周三4815股下跌；周五创业板三触-50%极值、年末弱平衡，全周无普涨确认）</span></td></tr>
+</table>
+
+<h3>六、下周关注</h3>
+<div class="box" style="margin:0">
+① <b>年末收官量能</b>：1.2万亿地量区能否止跌企稳——1.5万亿企稳是前置信号，1.8万亿门槛仍远；<br>
+② <b>外围流动性</b>：核心PCE 3.4%三年新高后1月FOMC加息定价与10Y美债&gt;5%的持续性；<br>
+③ <b>距线修复路径</b>：-2.95%缺口约119点，关注2027年首个交易周能否放量收复MA50（约4021.8）；<br>
+④ <b>动量榜首易主风险</b>：消费动量连续衰减（+14.6%→+9.3%），若跌破银行，关注医药/黄金/宽基的接力结构；<br>
+⑤ 跨年期动量换挡窗口（12月末-1月初），衰减竞赛进入重判期——2026年最大的alpha来自"不做"的结论继续有效。
 </div>
 
 </div>
